@@ -1,0 +1,20 @@
+{
+  "brand": "Mindtools Kineo",
+  "domain": "mindtools-kineo.com",
+  "markets": [
+    "US"
+  ],
+  "jobRole": "Marketing Specialist - APAC",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-27T16:31:42.442Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

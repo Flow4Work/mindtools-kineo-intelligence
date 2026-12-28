@@ -1,0 +1,194 @@
+{
+  "checkedAt": "2026-12-28",
+  "ownId": "mindtools-kineo",
+  "title": {
+    "benchmark": {
+      "en": "Product Benchmark",
+      "ko": "제품 벤치마크"
+    },
+    "demand": {
+      "en": "Emerging Search Demand",
+      "ko": "떠오르는 검색 수요"
+    }
+  },
+  "benchmark": {
+    "columns": [
+      {
+        "id": "mindtools-kineo",
+        "name": "Mindtools Kineo",
+        "own": true
+      },
+      {
+        "id": "docebo",
+        "name": "Docebo"
+      },
+      {
+        "id": "cornerstone",
+        "name": "Cornerstone"
+      },
+      {
+        "id": "go1",
+        "name": "Go1"
+      }
+    ],
+    "rows": [
+      {
+        "id": "library",
+        "label": "Course library",
+        "labelKo": "기성콘텐츠",
+        "cells": {
+          "mindtools-kineo": {
+            "v": "yes",
+            "note": "500+ ready-made Kineo Courses across compliance, wellbeing and workplace skills; named a Top 20 Online Learning Library in 2026.",
+            "noteKo": "컴플라이언스·웰빙·직무 스킬을 아우르는 기성 과정 500개 이상(Kineo Courses), 2026년 'Top 20 온라인 학습 라이브러리' 선정.",
+            "sourceUrl": "https://mindtools-kineo.com/products-services/performance-enablement/kineo-courses/"
+          },
+          "docebo": {
+            "v": "yes",
+            "note": "Content Marketplace curates third-party content from hundreds of providers (Go1, OpenSesame); Docebo Learn cites 30,000+ courses and certifications.",
+            "noteKo": "콘텐츠 마켓플레이스에서 Go1·OpenSesame 등 수백 개 공급사의 기성 콘텐츠를 큐레이션하며, Docebo Learn은 3만 개 이상의 과정·자격을 제시.",
+            "sourceUrl": "https://www.docebo.com/products/content/"
+          },
+          "cornerstone": {
+            "v": "yes",
+            "note": "Content Subscriptions give 'premium, award-winning, expertly curated learning content across all modalities', alongside Content Studio authoring.",
+            "noteKo": "Content Subscriptions로 '모든 학습 형식을 아우르는, 수상 경력의 전문가 큐레이션 프리미엄 콘텐츠'를 제공하고 Content Studio 저작 도구를 함께 제공.",
+            "sourceUrl": "https://www.cornerstoneondemand.com/platform/content-suite/"
+          },
+          "go1": {
+            "v": "yes",
+            "note": "One subscription for 80,000+ courses from 300+ providers in 120+ languages, with 100+ pre-curated playlists.",
+            "noteKo": "300개 이상 공급사의 8만 개 이상 과정을 120개 이상 언어로 단일 구독에 제공, 사전 큐레이션 플레이리스트 100개 이상.",
+            "sourceUrl": "https://www.go1.com/plans"
+          }
+        }
+      },
+      {
+        "id": "ai_coach",
+        "label": "AI coaching",
+        "labelKo": "AI코칭",
+        "cells": {
+          "mindtools-kineo": {
+            "v": "yes",
+            "note": "Ask M: Coach gives on-demand AI coaching grounded in expert-reviewed Mindtools Kineo content, in the flow of work (desktop; mobile app on higher tiers).",
+            "noteKo": "Ask M: Coach가 전문가 검토 콘텐츠에 근거해 업무 흐름 속 온디맨드 AI 코칭을 제공(데스크톱, 상위 요금제는 모바일 앱).",
+            "sourceUrl": "https://mindtools-kineo.com/products-services/performance-enablement/m-suite/"
+          },
+          "docebo": {
+            "v": "yes",
+            "note": "AI assistant answers learners and admins, AI Tutor sits inside every course, and the Roleplay add-on 'replicates the effectiveness of live coaching at scale'.",
+            "noteKo": "AI 어시스턴트가 학습자·관리자를 돕고 모든 과정에 AI Tutor가 내장되며, Roleplay 애드온은 '실시간 코칭의 효과를 규모화'한다고 설명.",
+            "sourceUrl": "https://www.docebo.com/products/ai-assistant/"
+          },
+          "cornerstone": {
+            "v": "partial",
+            "note": "Immerse Companion offers 'real-time training and coaching' with AI role play, but only via an early-access sign-up; core embedded AI is recommendations.",
+            "noteKo": "Immerse Companion이 AI 롤플레이로 '실시간 교육·코칭'을 제공하지만 얼리액세스 신청 단계('가장 먼저 체험')이며, 핵심 AI는 개인화 추천 수준.",
+            "sourceUrl": "https://www.cornerstoneondemand.com/platform/immersive-ai-learning-companion/"
+          },
+          "go1": {
+            "v": "partial",
+            "note": "Go1 AI adds AI Chat, AI-Enhanced Search and AI-assisted playlist curation, plus personalised recommendations; no AI coach or role-play practice is stated.",
+            "noteKo": "Go1 AI가 AI Chat·AI 검색·플레이리스트 큐레이션과 개인화 추천을 제공하지만, AI 코치나 롤플레이 학습은 언급되지 않음.",
+            "sourceUrl": "https://www.go1.com/go1-ai"
+          }
+        }
+      },
+      {
+        "id": "skills",
+        "label": "Skills assessment",
+        "labelKo": "스킬진단",
+        "cells": {
+          "mindtools-kineo": {
+            "v": "yes",
+            "note": "Manager Skills Assessment scores managers on 12 research-based skills and benchmarks teams; Skills Accelerator adds gap analysis in M: Suite Professional+.",
+            "noteKo": "Manager Skills Assessment가 12개 연구 기반 스킬을 진단·팀 벤치마킹하고, Skills Accelerator가 같은 갭 분석을 M: Suite Professional 이상에 제공.",
+            "sourceUrl": "https://mindtools-kineo.com/products-services/performance-enablement/manager-skills-assessment/"
+          },
+          "docebo": {
+            "v": "yes",
+            "note": "Skills Intelligence (powered by 365Talents) infers and validates skills from work data, maps supply and demand and spots gaps; sold as its own package.",
+            "noteKo": "Skills Intelligence(365Talents 기반)가 업무 데이터로 스킬을 추론·검증하고 수요·공급을 매핑해 갭을 파악하며 별도 패키지로 판매.",
+            "sourceUrl": "https://www.docebo.com/products/skills-intelligence/"
+          },
+          "cornerstone": {
+            "v": "yes",
+            "note": "Skills Optimization ships a pre-built skills library and learning recommendations by skill gap; org-wide gap mapping needs the Skills Architect add-on.",
+            "noteKo": "Skills Optimization이 기본 스킬 라이브러리와 갭 기반 학습 추천을 제공하고, 조직 단위 갭 매핑은 Skills Architect 애드온이 담당.",
+            "sourceUrl": "https://www.cornerstoneondemand.com/platform/skills-optimization/"
+          },
+          "go1": {
+            "v": "no",
+            "note": "Go1 states it does 'not provide formal skills assessments or gap-analysis tools', only skills-growth trends from completed courses.",
+            "noteKo": "Go1은 '정식 스킬 진단이나 갭 분석 도구는 제공하지 않는다'고 명시하며, 완료 과정 기반 스킬 성장 추세만 제공.",
+            "sourceUrl": "https://www.go1.com/product/reporting-insights"
+          }
+        }
+      },
+      {
+        "id": "integrations",
+        "label": "Integrations",
+        "labelKo": "HR·LMS연동",
+        "cells": {
+          "mindtools-kineo": {
+            "v": "partial",
+            "note": "SSO is on every M: Suite tier and Enterprise adds 'additional integration' options, but no named Workday, Teams or Salesforce connectors are published.",
+            "noteKo": "모든 M: Suite 요금제에 SSO가 포함되고 Enterprise에 '추가 연동 옵션'이 있지만, Workday·Teams·Salesforce 등 구체적 커넥터는 공개되지 않음.",
+            "sourceUrl": "https://mindtools-kineo.com/products-services/performance-enablement/m-suite/"
+          },
+          "docebo": {
+            "v": "yes",
+            "note": "400+ secure integrations including native Microsoft Teams, Salesforce, ADP Workforce Now and BambooHR; Elevate includes 4, Enterprise 6, custom via APIs.",
+            "noteKo": "Microsoft Teams·Salesforce·ADP·BambooHR 등 400개 이상 연동. Elevate 4개·Enterprise 6개 포함, 그 외 API·웹훅으로 확장.",
+            "sourceUrl": "https://www.docebo.com/products/integrations/"
+          },
+          "cornerstone": {
+            "v": "yes",
+            "note": "Extend Marketplace supplies prebuilt connectors, APIs and webhooks; the LMS FAQ names Salesforce, Microsoft Teams and Workday integrations.",
+            "noteKo": "Extend 마켓플레이스에 기성 커넥터·API·웹훅이 있고, LMS FAQ에서 Salesforce·Microsoft Teams·Workday 연동을 명시.",
+            "sourceUrl": "https://www.cornerstoneondemand.com/platform/extend-integrations/"
+          },
+          "go1": {
+            "v": "yes",
+            "note": "Content and data plug into '75+ tech partners' (70+ HR and LMS systems) across LXP, LMS, HRIS and HCM categories.",
+            "noteKo": "'75개 이상 기술 파트너'(HR·LMS 시스템 70개 이상)와 연동해 LXP·LMS·HRIS·HCM에 콘텐츠와 데이터를 연결.",
+            "sourceUrl": "https://www.go1.com/product/technology-integrations"
+          }
+        }
+      },
+      {
+        "id": "mobile",
+        "label": "Mobile app",
+        "labelKo": "모바일앱",
+        "cells": {
+          "mindtools-kineo": {
+            "v": "partial",
+            "note": "The mobile app is listed only for Ask M: Coach on M: Suite Professional and Enterprise; the Essentials tier is 'desktop only'.",
+            "noteKo": "모바일 앱은 M: Suite Professional·Enterprise의 Ask M: Coach에만 제공되며, Essentials는 '데스크톱 전용'.",
+            "sourceUrl": "https://mindtools-kineo.com/products-services/performance-enablement/m-suite/"
+          },
+          "docebo": {
+            "v": "yes",
+            "note": "Go.Learn app on the Apple App Store and Google Play works offline; a branded app is offered on the Enterprise package.",
+            "noteKo": "Go.Learn 앱이 앱스토어·구글플레이에 있으며 오프라인 학습을 지원, 브랜드 앱은 Enterprise 패키지에 포함.",
+            "sourceUrl": "https://www.docebo.com/products/mobile-app/"
+          },
+          "cornerstone": {
+            "v": "yes",
+            "note": "The Cornerstone app is on Google Play and the App Store, letting learners access content anywhere 'even offline'.",
+            "noteKo": "Cornerstone 앱이 구글플레이·앱스토어에 있으며 '오프라인에서도' 콘텐츠에 접근할 수 있다고 안내.",
+            "sourceUrl": "https://www.cornerstoneondemand.com/platform/learning-management-lms/"
+          },
+          "go1": {
+            "v": "partial",
+            "note": "Learners reach Go1 through a 'mobile-optimized platform' and mobile-accessible content; no native iOS or Android app is stated on official pages.",
+            "noteKo": "'모바일 최적화 플랫폼'과 모바일 접근 가능 콘텐츠를 제공하지만, 공식 페이지에 iOS·Android 전용 앱 언급은 없음.",
+            "sourceUrl": "https://www.go1.com/faqs"
+          }
+        }
+      }
+    ]
+  },
+  "basis": "Every cell comes from an official page fetched on 2026-12-28 (see cells.<company>.sourceUrl). yes = stated on an official page; partial = offered with a named limitation (tier, add-on, early access or limited form); no = not offered on the official pages checked.",
+  "note": "Docebo, Cornerstone and Go1 are the three best-known, best-funded enterprise L&D suites that overlap most with Mindtools Kineo (LMS + ready-made content + skills/AI) and all publish complete official feature and pricing pages. Docebo and Cornerstone set the enterprise 'workforce readiness' LMS benchmark, while Go1 is the largest content-library aggregator (80,000+ courses from 300+ providers) and the closest analogue to Kineo Courses. Free trial is left out to keep the card at five rows (user, 2026-12-28)."
+}

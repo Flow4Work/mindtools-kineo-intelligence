@@ -1,0 +1,609 @@
+{
+  "checkedAt": "2026-12-28",
+  "contentPages": [
+    [
+      "Home — Workplace learning that drives performance",
+      "홈 — 성과를 이끄는 직무 학습",
+      "https://mindtools-kineo.com/"
+    ],
+    [
+      "Solutions",
+      "솔루션",
+      "https://mindtools-kineo.com/solutions/"
+    ],
+    [
+      "Products and services",
+      "제품 및 서비스",
+      "https://mindtools-kineo.com/products-services/"
+    ],
+    [
+      "M: Suite (manager development platform & pricing)",
+      "M: Suite(관리자 개발 플랫폼·가격)",
+      "https://mindtools-kineo.com/products-services/performance-enablement/m-suite/"
+    ],
+    [
+      "Kineo Courses (ready-made course library)",
+      "Kineo Courses(상비 과정 라이브러리)",
+      "https://mindtools-kineo.com/products-services/performance-enablement/kineo-courses/"
+    ],
+    [
+      "Totara enterprise LMS",
+      "Totara 엔터프라이즈 LMS",
+      "https://mindtools-kineo.com/products-services/learning-platforms/totara/"
+    ],
+    [
+      "Learnforce LMS",
+      "Learnforce LMS",
+      "https://mindtools-kineo.com/products-services/learning-platforms/learnforce/"
+    ],
+    [
+      "Book a demo",
+      "데모 신청",
+      "https://mindtools-kineo.com/book-a-demo/"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Docebo",
+      "price": "—",
+      "free": [
+        "Enterprise LMS and skills-intelligence \"workforce readiness\" platform, sold as packages (Elevate, Enterprise, Federal); pricing is quote-based.",
+        "엔터프라이즈 LMS와 스킬 인텔리전스를 결합한 \"워크포스 리디니스\" 플랫폼으로, Elevate·Enterprise·Federal 패키지로 판매하며 가격은 견적제입니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.docebo.com/pricing/",
+      "note": [
+        "Enterprise LMS and skills-intelligence \"workforce readiness\" platform, sold as packages (Elevate, Enterprise, Federal); pricing is quote-based.",
+        "엔터프라이즈 LMS와 스킬 인텔리전스를 결합한 \"워크포스 리디니스\" 플랫폼으로, Elevate·Enterprise·Federal 패키지로 판매하며 가격은 견적제입니다."
+      ]
+    },
+    {
+      "name": "LearnUpon",
+      "price": "—",
+      "free": [
+        "LMS for employee, customer and member training (\"Agentic LMS\"), with three core products and add-on plans; pricing is quote-based.",
+        "직원·고객·회원 교육용 LMS(\"에이전틱 LMS\")로, 3개 핵심 제품과 애드온 플랜을 제공하며 가격은 견적제입니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.learnupon.com/pricing/",
+      "note": [
+        "LMS for employee, customer and member training (\"Agentic LMS\"), with three core products and add-on plans; pricing is quote-based.",
+        "직원·고객·회원 교육용 LMS(\"에이전틱 LMS\")로, 3개 핵심 제품과 애드온 플랜을 제공하며 가격은 견적제입니다."
+      ]
+    },
+    {
+      "name": "Cornerstone",
+      "price": "—",
+      "free": [
+        "Large-suite LMS and talent platform (\"The Intelligence Platform for Workforce Readiness\"), stated as trusted by 7,000+ organisations; pricing is quote-based.",
+        "대형 LMS·인재 플랫폼(\"워크포스 리디니스를 위한 인텔리전스 플랫폼\")으로, 7,000개 이상 기관이 사용한다고 밝히며 가격은 견적제입니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.cornerstoneondemand.com/pricing/",
+      "note": [
+        "Large-suite LMS and talent platform (\"The Intelligence Platform for Workforce Readiness\"), stated as trusted by 7,000+ organisations; pricing is quote-based.",
+        "대형 LMS·인재 플랫폼(\"워크포스 리디니스를 위한 인텔리전스 플랫폼\")으로, 7,000개 이상 기관이 사용한다고 밝히며 가격은 견적제입니다."
+      ]
+    },
+    {
+      "name": "Go1",
+      "price": "—",
+      "free": [
+        "AI-powered L&D platform and content library (\"Simplify employee training\"); also appears in Kineo's partner logo carousel; no public prices on its pricing page.",
+        "AI 기반 L&D 플랫폼·콘텐츠 라이브러리(\"직원 교육을 단순하게\")로, 키네오 파트너 로고에도 등장하며 가격 페이지에 공개 가격이 없습니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.go1.com/pricing",
+      "note": [
+        "AI-powered L&D platform and content library (\"Simplify employee training\"); also appears in Kineo's partner logo carousel; no public prices on its pricing page.",
+        "AI 기반 L&D 플랫폼·콘텐츠 라이브러리(\"직원 교육을 단순하게\")로, 키네오 파트너 로고에도 등장하며 가격 페이지에 공개 가격이 없습니다."
+      ]
+    },
+    {
+      "name": "Learning Pool",
+      "price": "—",
+      "free": [
+        "UK-based \"Workforce Enablement System\" combining LMS, content and analytics for public-sector and enterprise buyers; pricing is quote-based.",
+        "영국 기반 \"워크포스 인에이블먼트 시스템\"으로 LMS·콘텐츠·분석을 공공·대기업 고객에게 제공하며 가격은 견적제입니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://learningpool.com/pricing/",
+      "note": [
+        "UK-based \"Workforce Enablement System\" combining LMS, content and analytics for public-sector and enterprise buyers; pricing is quote-based.",
+        "영국 기반 \"워크포스 인에이블먼트 시스템\"으로 LMS·콘텐츠·분석을 공공·대기업 고객에게 제공하며 가격은 견적제입니다."
+      ]
+    },
+    {
+      "name": "Sponge",
+      "price": "—",
+      "free": [
+        "UK award-winning digital learning provider offering bespoke e-learning, learning consultancy and strategy; its /pricing/ URL returns 404.",
+        "영국 디지털 학습 제공사로 맞춤형 이러닝과 학습 컨설팅·전략을 제공하며, /pricing/ 페이지는 404입니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://spongelearning.com/",
+      "note": [
+        "UK award-winning digital learning provider offering bespoke e-learning, learning consultancy and strategy; its /pricing/ URL returns 404.",
+        "영국 디지털 학습 제공사로 맞춤형 이러닝과 학습 컨설팅·전략을 제공하며, /pricing/ 페이지는 404입니다."
+      ]
+    },
+    {
+      "name": "HSI",
+      "price": "—",
+      "free": [
+        "Compliance and safety training provider (search sample includes \"health and safety institute\"); site blocked automated fetch with 403, so no pricing was verified.",
+        "컴플라이언스·안전 교육 제공사(검색 표본에 \"health and safety institute\" 포함). 사이트가 403으로 자동 수집을 막아 가격은 확인하지 못했습니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://hsi.com/",
+      "note": [
+        "Compliance and safety training provider (search sample includes \"health and safety institute\"); site blocked automated fetch with 403, so no pricing was verified.",
+        "컴플라이언스·안전 교육 제공사(검색 표본에 \"health and safety institute\" 포함). 사이트가 403으로 자동 수집을 막아 가격은 확인하지 못했습니다."
+      ]
+    },
+    {
+      "name": "SafetyCulture (Mitti)",
+      "price": "$24/seat/month (Premium, billed annually; $29 monthly)",
+      "free": [
+        "Frontline workplace-operations app that bundles training and compliance; public per-seat pricing (Free $0, Premium $24/seat/mo billed annually, $29 monthly).",
+        "현장 직원용 운영 앱에 교육·컴플라이언스를 묶어 판매하며, 좌석당 공개 가격이 있습니다(무료 $0, 프리미엄 연간 $24/좌석/월·월간 $29)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://safetyculture.com/pricing/",
+      "note": [
+        "Frontline workplace-operations app that bundles training and compliance; public per-seat pricing (Free $0, Premium $24/seat/mo billed annually, $29 monthly).",
+        "현장 직원용 운영 앱에 교육·컴플라이언스를 묶어 판매하며, 좌석당 공개 가격이 있습니다(무료 $0, 프리미엄 연간 $24/좌석/월·월간 $29)."
+      ]
+    },
+    {
+      "name": "Articulate",
+      "price": "$1,749/seat/year (Articulate 360 AI)",
+      "free": [
+        "Authoring and course-creation platform (Articulate 360: Rise, Storyline) sold to L&D teams, with public per-seat pricing.",
+        "L&D 팀을 대상으로 하는 저작·과정 제작 플랫폼(Articulate 360: Rise, Storyline)으로 좌석당 공개 가격이 있습니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.articulate.com/360/pricing/",
+      "note": [
+        "Authoring and course-creation platform (Articulate 360: Rise, Storyline) sold to L&D teams, with public per-seat pricing.",
+        "L&D 팀을 대상으로 하는 저작·과정 제작 플랫폼(Articulate 360: Rise, Storyline)으로 좌석당 공개 가격이 있습니다."
+      ]
+    },
+    {
+      "name": "Degreed",
+      "price": "—",
+      "free": [
+        "Learning and upskilling platform focused on skills, talent development and internal mobility; pricing page shows no public prices.",
+        "스킬·인재 개발·내부 이동에 초점을 둔 학습·업스킬링 플랫폼으로, 가격 페이지에 공개 가격이 없습니다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://degreed.com/pricing/",
+      "note": [
+        "Learning and upskilling platform focused on skills, talent development and internal mobility; pricing page shows no public prices.",
+        "스킬·인재 개발·내부 이동에 초점을 둔 학습·업스킬링 플랫폼으로, 가격 페이지에 공개 가격이 없습니다."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Ask HN: Is learning a waste of time?",
+        "Ask HN: Is learning a waste of time?"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "note": [
+        "Large Ask HN thread asking whether learning is a waste of time, reflecting the wider debate about self-directed learning and upskilling.",
+        "학습이 시간 낭비인지 묻는 대형 Ask HN 스레드로, 자기주도 학습과 업스킬링에 관한 폭넓은 논쟁을 보여줍니다."
+      ]
+    },
+    {
+      "title": [
+        "Launch HN: Keet (YC S24) – An app to create video courses on anything",
+        "Launch HN: Keet (YC S24) – An app to create video courses on anything"
+      ],
+      "url": "https://news.ycombinator.com/item?id=49259309",
+      "note": [
+        "Launch HN for Keet, an app for creating video courses, showing new competition in course-authoring tools.",
+        "영상 강좌 제작 앱 Keet의 Launch HN으로, 강좌 저작 도구 시장의 새로운 경쟁을 보여줍니다."
+      ]
+    },
+    {
+      "title": [
+        "Show HN: I built a free, Python micro-learning platform with real Python tasks",
+        "Show HN: I built a free, Python micro-learning platform with real Python tasks"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50508720",
+      "note": [
+        "Show HN for a free Python micro-learning platform with hands-on tasks, an adjacent microlearning entrant.",
+        "실습 과제가 있는 무료 Python 마이크로러닝 플랫폼 Show HN으로, 인접 마이크로러닝 신규 진입자입니다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/mindtools-kineo",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/c/MindToolsVids",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/mindtools_kineo/",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/mindtoolskineo",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://twitter.com/Mind_Tools",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Add APAC proof to demo page",
+        "데모 페이지에 APAC 사례 추가"
+      ],
+      "body": [
+        "The Book a free demo page lists platform benefits and an email address but shows no customer story, logo or local proof. Client stories such as Cerebral Palsy Alliance (published 16 Dec 2026) exist but are not referenced on the demo page.",
+        "Book a free demo 페이지는 플랫폼 혜택과 이메일 주소만 보여 주고 고객 사례나 로고, 지역 근거가 없습니다. Cerebral Palsy Alliance(2026년 12월 16일 게시) 같은 고객 스토리는 있지만 데모 페이지에서는 언급되지 않습니다."
+      ],
+      "hypothesis": [
+        "Adding an APAC client story and a local time-zone line next to the demo form will lift demo requests from APAC visitors.",
+        "데모 양식 옆에 APAC 고객 사례와 현지 시간대 안내를 넣으면 APAC 방문자의 데모 신청이 늘어납니다."
+      ],
+      "test": [
+        "A/B test the current demo page against a variant with an APAC client story and a local time-zone note, 50/50 for 4 weeks or 400 sessions per variant.",
+        "현재 데모 페이지와 APAC 고객 사례·현지 시간대 문구를 넣은 변형을 50 대 50으로 4주간 또는 변형당 400세션까지 A/B 테스트합니다."
+      ],
+      "kpi": [
+        "Demo request conversion rate (demo_request_submitted / campaign_landing_view).",
+        "데모 신청 전환율(demo_request_submitted / campaign_landing_view)."
+      ],
+      "guardrail": [
+        "Share of demo leads accepted by Sales stays flat or improves.",
+        "영업이 수용하는 데모 리드 비율이 유지되거나 개선되어야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "demo-page-no-proof"
+        ],
+        "reviewTopics": [
+          "proof"
+        ],
+        "pages": [
+          2
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Capture emails on the reports page",
+        "보고서 페이지에서 이메일 수집"
+      ],
+      "body": [
+        "Reports and guides are a main content offer (for example AI Upskilling as a Strategic Imperative, June 2026, and Cybersecurity's Tipping Point, November 2026), but the listing presents them with Learn more links only, so a browser who is not ready to book a demo has no low-commitment step visible there.",
+        "보고서·가이드는 핵심 콘텐츠 상품입니다(예: 2026년 6월 AI Upskilling as a Strategic Imperative, 2026년 11월 Cybersecurity's Tipping Point). 그러나 목록 페이지에는 Learn more 링크만 있어 데모를 신청할 준비가 안 된 방문자가 부담 없는 다음 단계를 찾기 어렵습니다."
+      ],
+      "hypothesis": [
+        "Offering an email signup for the report or the L&D Dispatch newsletter on the reports listing will create more APAC leads than sending readers only to a demo.",
+        "보고서 목록에서 보고서나 L&D 디스패치 뉴스레터 이메일 가입을 제안하면 데모로만 보내는 것보다 APAC 리드가 더 많이 생깁니다."
+      ],
+      "test": [
+        "For 3 weeks show a newsletter capture module to 50% of reports and guides visitors and compare signups per 100 sessions with the control.",
+        "3주간 보고서·가이드 방문자의 50%에게 뉴스레터 가입 모듈을 보여 주고 100세션당 가입 수를 대조군과 비교합니다."
+      ],
+      "kpi": [
+        "Newsletter signups per 100 reports and guides sessions.",
+        "보고서·가이드 100세션당 뉴스레터 가입 수."
+      ],
+      "guardrail": [
+        "Report page engagement does not drop and unsubscribe rate stays below the newsletter average.",
+        "보고서 페이지 참여도가 떨어지지 않고 수신거부율이 뉴스레터 평균 이하여야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "reports-no-capture"
+        ],
+        "reviewTopics": [
+          "lead-capture"
+        ],
+        "pages": [
+          3
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Localise one report for Australia",
+        "호주용 보고서 하나 현지화"
+      ],
+      "body": [
+        "Global reports and blog posts are written for a broad audience and the site already offers a Spanish version prompt, but APAC buyers see no Australia-specific examples or compliance context in the reports listing.",
+        "글로벌 보고서와 블로그 글은 폭넓은 독자를 대상으로 쓰여 있고 사이트는 이미 스페인어 버전 안내를 제공하지만, 보고서 목록에서 APAC 구매자는 호주 특유의 사례나 컴플라이언스 맥락을 볼 수 없습니다."
+      ],
+      "hypothesis": [
+        "An Australia-localised version of one report with local examples will convert better and earn more organic clicks than the global version.",
+        "현지 사례를 넣은 호주 맞춤 보고서 버전이 글로벌 버전보다 전환과 오가닉 클릭에서 더 나을 것입니다."
+      ],
+      "test": [
+        "Publish one localised landing page and split paid and newsletter traffic 50/50 between global and localised versions for 4 weeks.",
+        "현지화 랜딩 페이지 하나를 발행하고 4주간 유료·뉴스레터 유입을 글로벌·현지화 버전에 50 대 50으로 나눕니다."
+      ],
+      "kpi": [
+        "Download conversion rate and organic clicks on the localised page.",
+        "현지화 페이지의 다운로드 전환율과 오가닉 클릭 수."
+      ],
+      "guardrail": [
+        "Global report downloads do not decline (no cannibalisation).",
+        "글로벌 보고서 다운로드가 줄지 않아야 합니다(잠식 없음)."
+      ],
+      "evidence": {
+        "audit": [
+          "global-only-content"
+        ],
+        "reviewTopics": [
+          "localisation"
+        ],
+        "pages": [
+          3
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Add reminders to webinar invites",
+        "웨비나 초대에 리마인더 추가"
+      ],
+      "body": [
+        "Webinars are one of the channels named for this role, and the APAC webinar plan depends on registrants actually attending. A single invite without a reminder sequence loses attendees before the session.",
+        "웨비나는 이 직무가 명시한 채널 중 하나이며 APAC 웨비나 계획은 등록자가 실제 참석하는지에 달려 있습니다. 리마인더 없는 단일 초대는 세션 전에 참석자를 잃기 쉽습니다."
+      ],
+      "hypothesis": [
+        "A three-touch reminder sequence (day before, hour before, replay) will raise attendance and demo requests after the webinar.",
+        "세 번의 리마인더(하루 전, 한 시간 전, 다시보기)를 보내면 참석률과 웨비나 후 데모 신청이 올라갑니다."
+      ],
+      "test": [
+        "Alternate two APAC webinars or two audience halves: reminder sequence vs standard single reminder; compare attendance and demo requests within 7 days.",
+        "APAC 웨비나 두 회차 또는 오디언스 절반씩을 리마인더 시퀀스와 기존 단일 리마인더로 나눠 참석률과 7일 내 데모 신청을 비교합니다."
+      ],
+      "kpi": [
+        "Attendance rate and demo requests within 7 days of the webinar.",
+        "참석률과 웨비나 후 7일 내 데모 신청 수."
+      ],
+      "guardrail": [
+        "Unsubscribe rate does not rise above the newsletter average.",
+        "수신거부율이 뉴스레터 평균을 넘지 않아야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "webinar-no-reminders"
+        ],
+        "reviewTopics": [
+          "webinars"
+        ],
+        "pages": [
+          4
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Offer a report before the demo",
+        "데모 전 보고서 먼저 제안"
+      ],
+      "body": [
+        "Every primary call to action on the site is Book a demo, a high-commitment first step for a new APAC contact, while reports and guides offer a lower-commitment entry point.",
+        "사이트의 모든 주요 행동 유도는 Book a demo로, 새로운 APAC 연락처에는 부담이 큰 첫 단계입니다. 반면 보고서·가이드는 부담이 낮은 진입점입니다."
+      ],
+      "hypothesis": [
+        "Leading with the AI upskilling report on first touch will produce a lower cost per qualified lead than leading with a demo request.",
+        "첫 접촉에서 AI 업스킬링 보고서를 먼저 제안하면 데모 신청을 먼저 요청하는 것보다 적합 리드당 비용이 낮아집니다."
+      ],
+      "test": [
+        "Run two ad sets to the same APAC audience for 3 weeks, one to the report landing page and one to the demo page; compare cost per qualified lead.",
+        "같은 APAC 오디언스에 3주간 광고 세트 두 개를 운영해 하나는 보고서 페이지, 하나는 데모 페이지로 보내고 적합 리드당 비용을 비교합니다."
+      ],
+      "kpi": [
+        "Cost per marketing qualified lead (APAC).",
+        "APAC 마케팅 적합 리드당 비용."
+      ],
+      "guardrail": [
+        "Total demo requests from paid do not fall and lead-to-opportunity rate within 30 days holds.",
+        "유료 유입의 전체 데모 신청이 줄지 않고 30일 내 기회 전환율이 유지되어야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "demo-only-cta"
+        ],
+        "reviewTopics": [
+          "offers"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "mindtools|mind tools|kineo"
+    },
+    {
+      "id": "leadership",
+      "name": [
+        "Leadership development",
+        "리더십 개발"
+      ],
+      "color": "#b45309",
+      "match": "leadership|management development|manager skills|first.time manager|people manager|team leader"
+    },
+    {
+      "id": "compliance",
+      "name": [
+        "Compliance training",
+        "컴플라이언스 교육"
+      ],
+      "color": "#0e7490",
+      "match": "compliance|mandatory training|security awareness|cybersecurity|anti.bribery|risk training"
+    },
+    {
+      "id": "ai-skills",
+      "name": [
+        "AI upskilling",
+        "AI 역량 강화"
+      ],
+      "color": "#be123c",
+      "match": "ai upskilling|ai skills|ai training|artificial intelligence|genai|generative ai|ai literacy|ai adoption"
+    },
+    {
+      "id": "platforms",
+      "name": [
+        "Learning platforms",
+        "학습 플랫폼"
+      ],
+      "color": "#1d4ed8",
+      "match": "lms|learning platform|learning management|totara|learnforce|learning analytics|learning technology"
+    },
+    {
+      "id": "onboarding-skills",
+      "name": [
+        "Onboarding and skills",
+        "온보딩·스킬 개발"
+      ],
+      "color": "#6d28d9",
+      "match": "onboarding|induction|skills development|skills assessment|performance enablement|employee development|upskilling"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#6b7280",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "leadership",
+    "compliance",
+    "ai-skills",
+    "platforms",
+    "onboarding-skills",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

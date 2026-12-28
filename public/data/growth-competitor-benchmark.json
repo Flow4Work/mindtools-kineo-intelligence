@@ -1,0 +1,139 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Mindtools Kineo",
+      "domain": "mindtools-kineo.com",
+      "visits": 8240,
+      "mom": 0.94,
+      "search": 37.9,
+      "direct": 33.7,
+      "source": "https://vaneform.com/e/mindtools-kineo-com",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Docebo",
+      "domain": "docebo.com",
+      "visits": 135350,
+      "mom": -9.13,
+      "search": 30.2,
+      "direct": 48.1,
+      "source": "https://vaneform.com/e/docebo-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Enterprise LMS and skills-intelligence \"workforce readiness\" platform, sold as packages (Elevate, Enterprise, Federal); pricing is quote-based."
+    },
+    {
+      "name": "LearnUpon",
+      "domain": "learnupon.com",
+      "visits": 1270000,
+      "mom": -9.11,
+      "search": 7.2,
+      "direct": 59.2,
+      "source": "https://vaneform.com/e/learnupon-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "LMS for employee, customer and member training (\"Agentic LMS\"), with three core products and add-on plans; pricing is quote-based."
+    },
+    {
+      "name": "Cornerstone",
+      "domain": "cornerstoneondemand.com",
+      "visits": 150860,
+      "mom": -5.59,
+      "search": 32.1,
+      "direct": 49.3,
+      "source": "https://vaneform.com/e/cornerstoneondemand-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Large-suite LMS and talent platform (\"The Intelligence Platform for Workforce Readiness\"), stated as trusted by 7,000+ organisations; pricing is quote-based."
+    },
+    {
+      "name": "Go1",
+      "domain": "go1.com",
+      "visits": 197950,
+      "mom": -15.26,
+      "search": 7.5,
+      "direct": 42.9,
+      "source": "https://vaneform.com/e/go1-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "AI-powered L&D platform and content library (\"Simplify employee training\"); also appears in Kineo's partner logo carousel; no public prices on its pricing page."
+    },
+    {
+      "name": "Learning Pool",
+      "domain": "learningpool.com",
+      "visits": 209760,
+      "mom": -15.63,
+      "search": 13,
+      "direct": 45.5,
+      "source": "https://vaneform.com/e/learningpool-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "UK-based \"Workforce Enablement System\" combining LMS, content and analytics for public-sector and enterprise buyers; pricing is quote-based."
+    },
+    {
+      "name": "Sponge",
+      "domain": "spongelearning.com",
+      "visits": 4900,
+      "mom": 2.38,
+      "search": 37.6,
+      "direct": 33.1,
+      "source": "https://vaneform.com/e/spongelearning-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "UK award-winning digital learning provider offering bespoke e-learning, learning consultancy and strategy; its /pricing/ URL returns 404."
+    },
+    {
+      "name": "HSI",
+      "domain": "hsi.com",
+      "visits": 111650,
+      "mom": -9.19,
+      "search": 48.7,
+      "direct": 23.4,
+      "source": "https://vaneform.com/e/hsi-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Compliance and safety training provider (search sample includes \"health and safety institute\"); site blocked automated fetch with 403, so no pricing was verified."
+    },
+    {
+      "name": "SafetyCulture (Mitti)",
+      "domain": "safetyculture.com",
+      "visits": 924280,
+      "mom": -11.56,
+      "search": 4.3,
+      "direct": 75.3,
+      "source": "https://vaneform.com/e/safetyculture-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Frontline workplace-operations app that bundles training and compliance; public per-seat pricing (Free $0, Premium $24/seat/mo billed annually, $29 monthly)."
+    },
+    {
+      "name": "Articulate",
+      "domain": "articulate.com",
+      "visits": 3670000,
+      "mom": -13.68,
+      "search": 6,
+      "direct": 68.3,
+      "source": "https://vaneform.com/e/articulate-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Authoring and course-creation platform (Articulate 360: Rise, Storyline) sold to L&D teams, with public per-seat pricing."
+    },
+    {
+      "name": "Degreed",
+      "domain": "degreed.com",
+      "visits": 556760,
+      "mom": -10.72,
+      "search": 5.2,
+      "direct": 66.5,
+      "source": "https://vaneform.com/e/degreed-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Learning and upskilling platform focused on skills, talent development and internal mobility; pricing page shows no public prices."
+    }
+  ]
+}

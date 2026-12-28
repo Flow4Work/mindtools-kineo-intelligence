@@ -1,0 +1,58 @@
+{
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "Worldwide",
+  "collectedAt": "2026-12-28",
+  "periods": {
+    "prior": {
+      "start": "2026-10-29",
+      "end": "2026-11-27"
+    },
+    "recent": {
+      "start": "2026-11-28",
+      "end": "2026-12-27"
+    }
+  },
+  "rows": [
+    {
+      "query": "skills gap",
+      "en": "Skills gap",
+      "ko": "스킬 갭",
+      "prior": 0.9,
+      "recent": 3.2,
+      "change": 2.3
+    },
+    {
+      "query": "ai fluency",
+      "en": "AI fluency",
+      "ko": "AI 활용 역량",
+      "prior": 1,
+      "recent": 1.9,
+      "change": 0.9
+    },
+    {
+      "query": "ai tools for work",
+      "en": "AI tools for work",
+      "ko": "업무용 AI 도구",
+      "prior": 3.8,
+      "recent": 6.3,
+      "change": 2.5
+    },
+    {
+      "query": "2027 trends",
+      "en": "2027 trends",
+      "ko": "2027 트렌드",
+      "prior": 4.6,
+      "recent": 7.4,
+      "change": 2.8
+    },
+    {
+      "query": "2027 predictions",
+      "en": "2027 predictions",
+      "ko": "2027 전망",
+      "prior": 6.5,
+      "recent": 20.6,
+      "change": 14.1
+    }
+  ],
+  "note": "Google Trends search interest index (five queries compared, 60-day peak = 100), 30-day averages: Nov 28 - Dec 27, 2026 vs Oct 29 - Nov 27, 2026. Same five Mindtools Kineo demand keywords as the Overview top-left card; all rose at least 50% month over month."
+}

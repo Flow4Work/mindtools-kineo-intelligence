@@ -1,0 +1,1211 @@
+{
+  "reviews": [],
+  "ratings": [
+    {
+      "companyId": "mindtools-kineo",
+      "company": "Mindtools Kineo",
+      "platform": "Trustpilot",
+      "rating": 3.1,
+      "reviewCount": 146,
+      "url": "https://www.trustpilot.com/review/mindtools.com",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 29,
+        "2": 5,
+        "3": 5,
+        "4": 16,
+        "5": 45
+      },
+      "notes": "Trustpilot listing \"Mindtools\" (mindtools.com), TrustScore 3.1 from 146 reviews; displayed distribution 45% 5-star, 16% 4-star, 5% 3-star, 5% 2-star, 29% 1-star. Sorted by most recent, the newest review on the page is dated 2026-06-03, so none fall inside the 2026-07-01 to 2026-12-31 window."
+    },
+    {
+      "companyId": "mindtools-kineo",
+      "company": "Mindtools Kineo",
+      "platform": "G2",
+      "rating": 3.8,
+      "reviewCount": 14,
+      "url": "https://www.g2.com/products/mind-tools/reviews",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 14,
+        "2": 0,
+        "3": 7,
+        "4": 21,
+        "5": 57
+      },
+      "notes": "Product \"Mind Tools\" by seller Mindtools Kineo. G2 says the profile was last updated 2026-11-27 and shows 14 reviews (57% 5-star, 21% 4-star, 7% 3-star, 0% 2-star, 14% 1-star). g2.com returned a DataDome 403 to direct fetch and a CAPTCHA in the browser, so figures come from search-engine snippets of the G2 page; review-level dates were not readable."
+    },
+    {
+      "companyId": "mindtools-kineo",
+      "company": "Mindtools Kineo",
+      "platform": "SoftwareFinder",
+      "rating": 3.5,
+      "reviewCount": 10,
+      "url": "https://softwarefinder.com/lms/mind-tools-for-business/reviews",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": 20,
+        "2": 0,
+        "3": 20,
+        "4": 30,
+        "5": 30
+      },
+      "notes": "Listing \"Mind Tools for Business\"; page last updated 2026-09-07, 10 verified-customer reviews, 3.5 average. The most recent review displayed is dated September 2022, so none are in the 2026 H2 window."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-28",
+  "officialSources": [
+    {
+      "url": "https://mindtools-kineo.com/products-services/performance-enablement/m-suite/",
+      "type": "official website"
+    },
+    {
+      "url": "https://mindtoolskineo.bamboohr.com/careers/46",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tp-6b2baf5c",
+      "companyId": "pluralsight",
+      "company": "Pluralsight",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Lying website AVOID COMPLETELY",
+      "titleI18n": [
+        "Lying website AVOID COMPLETELY",
+        "거짓말하는 웹사이트, 완전히 피하세요"
+      ],
+      "summary": [
+        "Reviewer says the site advertised several KQL courses, but after subscribing none were available and there was no quick way to reach support.",
+        "웹사이트가 여러 KQL 강좌를 광고했지만 구독 후에는 하나도 없었고 지원팀에 빠르게 연락할 방법도 없었다고 주장합니다."
+      ],
+      "text": "Reviewer says the site advertised several KQL courses, but after subscribing none were available and there was no quick way to reach support.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b2baf5c",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2baf5c",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b16e4e6",
+      "companyId": "pluralsight",
+      "company": "Pluralsight",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-07",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Charged €204.47 for a free trial – Absolutely disgraceful customer service",
+      "titleI18n": [
+        "Charged €204.47 for a free trial – Absolutely disgraceful customer service",
+        "무료 체험에 €204.47이 청구됐다, 형편없는 고객 서비스"
+      ],
+      "summary": [
+        "Says a 10-day free trial advertised at €167 a year immediately charged €204.47 without activating a subscription or issuing an invoice, and support sent only automated replies for six days.",
+        "연 €167로 광고된 10일 무료 체험에 가입하자마자 구독 활성화나 청구서도 없이 €204.47이 청구됐고, 6일 동안 자동 답변만 받았다고 합니다."
+      ],
+      "text": "Says a 10-day free trial advertised at €167 a year immediately charged €204.47 without activating a subscription or issuing an invoice, and support sent only automated replies for six days.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b16e4e6",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b16e4e6",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ad8afcd",
+      "companyId": "pluralsight",
+      "company": "Pluralsight",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Is 1/2 star available?",
+      "titleI18n": [
+        "Is 1/2 star available?",
+        "0.5점도 줄 수 있나요?"
+      ],
+      "summary": [
+        "Calls the product average at best and says repeated attempts to cancel failed, forcing the reviewer to block payments through Amex.",
+        "제품은 평범한 수준이고 구독 취소 시도가 계속 실패해 결국 Amex를 통해 결제를 차단해야 했다고 말합니다."
+      ],
+      "text": "Calls the product average at best and says repeated attempts to cancel failed, forcing the reviewer to block payments through Amex.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6ad8afcd",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad8afcd",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a91b9be",
+      "companyId": "pluralsight",
+      "company": "Pluralsight",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I never agreed to automatic renewal",
+      "titleI18n": [
+        "I never agreed to automatic renewal",
+        "자동 갱신에 동의한 적 없다"
+      ],
+      "summary": [
+        "Was charged for another year without agreeing to auto-renewal and says there is no way to cancel the remaining year.",
+        "자동 갱신에 동의하지 않았는데 1년치가 청구됐고 남은 기간을 취소할 방법이 없다고 말합니다."
+      ],
+      "text": "Was charged for another year without agreeing to auto-renewal and says there is no way to cancel the remaining year.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6a91b9be",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a91b9be",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a7cdd35",
+      "companyId": "pluralsight",
+      "company": "Pluralsight",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Labs are too broken to educate anyone",
+      "titleI18n": [
+        "Labs are too broken to educate anyone",
+        "실습 환경이 너무 고장 나 교육이 안 된다"
+      ],
+      "summary": [
+        "Rates Pluralsight lab functionality at about 20%, saying broken virtual environments mean learners spend their time fighting bugs.",
+        "Pluralsight 실습 기능을 약 20% 수준으로 평가하며, 가상 환경이 망가져 학습 대신 버그와 싸우게 된다고 말합니다."
+      ],
+      "text": "Rates Pluralsight lab functionality at about 20%, saying broken virtual environments mean learners spend their time fighting bugs.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6a7cdd35",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a7cdd35",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a565874",
+      "companyId": "pluralsight",
+      "company": "Pluralsight",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Logged in on March 4th anWebsite constantly crashes mid-course, absolutely uselessd the site…",
+      "titleI18n": [
+        "Logged in on March 4th anWebsite constantly crashes mid-course, absolutely uselessd the site…",
+        "사이트가 강의 도중 계속 다운돼 완전히 쓸모없다…"
+      ],
+      "summary": [
+        "Says the site froze three times during a course and lost all progress, calling it embarrassing for a tech platform.",
+        "강의 도중 사이트가 세 번 멈추고 진행 상황이 모두 날아갔다며 기술 플랫폼으로서 부끄럽다고 말합니다."
+      ],
+      "text": "Says the site froze three times during a course and lost all progress, calling it embarrassing for a tech platform.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6a565874",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a565874",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2aceff",
+      "companyId": "pluralsight",
+      "company": "Pluralsight",
+      "platform": "Trustpilot",
+      "rating": 3,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Charged $667 CAD after free trial with no way to cancel",
+      "titleI18n": [
+        "Charged $667 CAD after free trial with no way to cancel",
+        "무료 체험 후 취소 방법도 없이 $667 CAD가 청구됐다"
+      ],
+      "summary": [
+        "Had no option to cancel the trial or subscription, was charged $667 CAD with zero usage and got only an AI reply citing a no-refund policy; a human specialist refunded it the next day and the rating was raised.",
+        "체험이나 구독을 취소할 방법이 없어 사용하지도 않은 채 $667 CAD가 청구됐고 AI 답변만 받았지만, 다음 날 담당자가 환불해 줘 평가를 올렸다고 합니다."
+      ],
+      "text": "Had no option to cancel the trial or subscription, was charged $667 CAD with zero usage and got only an AI reply citing a no-refund policy; a human specialist refunded it the next day and the rating was raised.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2aceff",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2aceff",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6af5b68e",
+      "companyId": "pluralsight",
+      "company": "Pluralsight",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great UX",
+      "titleI18n": [
+        "Great UX",
+        "훌륭한 UX"
+      ],
+      "summary": [
+        "Praises the UX, quick and useful learning solutions and the Skill IQ assessment.",
+        "UX와 빠르고 유용한 학습 솔루션, Skill IQ 평가가 좋다고 칭찬합니다."
+      ],
+      "text": "Praises the UX, quick and useful learning solutions and the Skill IQ assessment.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6af5b68e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af5b68e",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae4c995",
+      "companyId": "pluralsight",
+      "company": "Pluralsight",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-10-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Fantastic platform for learning",
+      "titleI18n": [
+        "Fantastic platform for learning",
+        "학습에 환상적인 플랫폼"
+      ],
+      "summary": [
+        "Calls Pluralsight the best technical training platform they have used, citing easy navigation, custom learning channels and paths, thoughtful updates and growing content that includes soft skills.",
+        "쉬운 탐색, 맞춤형 학습 채널과 경로, 알찬 업데이트, 소프트 스킬까지 아우르는 콘텐츠를 들어 지금까지 써 본 최고의 기술 교육 플랫폼이라고 평가합니다."
+      ],
+      "text": "Calls Pluralsight the best technical training platform they have used, citing easy navigation, custom learning channels and paths, thoughtful updates and growing content that includes soft skills.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6ae4c995",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae4c995",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2fd6ed",
+      "companyId": "udemy",
+      "company": "Udemy",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "30days refund guarentee is a scam.",
+      "titleI18n": [
+        "30days refund guarentee is a scam.",
+        "30일 환불 보장은 사기다"
+      ],
+      "summary": [
+        "Says the 30-day refund guarantee is refused once about 5% of a course is watched, while the policy never defines how much viewing is \"too much\".",
+        "강의를 5%만 봐도 30일 환불 보장을 거부하면서, 정책 페이지에는 얼마나 봐야 \"너무 많이\" 본 것인지 정의돼 있지 않다고 주장합니다."
+      ],
+      "text": "Says the 30-day refund guarantee is refused once about 5% of a course is watched, while the policy never defines how much viewing is \"too much\".",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b2fd6ed",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2fd6ed",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b229f14",
+      "companyId": "udemy",
+      "company": "Udemy",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Udemy was DESTROYED by the same team of people managing it. An example of ABSOLUTE INCOMPETENCE.",
+      "titleI18n": [
+        "Udemy was DESTROYED by the same team of people managing it. An example of ABSOLUTE INCOMPETENCE.",
+        "Udemy는 경영진 때문에 망했다, 무능의 표본"
+      ],
+      "summary": [
+        "Blames Udemy's management team for ruining the platform and calls the situation absolute incompetence.",
+        "Udemy를 운영하는 경영진이 플랫폼을 망가뜨렸다며 완전한 무능이라고 비판합니다."
+      ],
+      "text": "Blames Udemy's management team for ruining the platform and calls the situation absolute incompetence.",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6b229f14",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b229f14",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b1d4aaf",
+      "companyId": "udemy",
+      "company": "Udemy",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Do Not EVER Get Their Subscription Plan Buy Individual Courses",
+      "titleI18n": [
+        "Do Not EVER Get Their Subscription Plan Buy Individual Courses",
+        "구독 요금제는 절대 사지 말고 개별 강좌를 사세요"
+      ],
+      "summary": [
+        "Says the subscription excludes the instructors and courses that motivated the purchase, and that the advertised \"cancel anytime\" promise did not hold.",
+        "구독을 결심하게 한 강사와 강좌가 정작 구독에 포함되지 않으며, 광고한 \"언제든 취소\" 약속도 지켜지지 않았다고 말합니다."
+      ],
+      "text": "Says the subscription excludes the instructors and courses that motivated the purchase, and that the advertised \"cancel anytime\" promise did not hold.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b1d4aaf",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1d4aaf",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b03423a",
+      "companyId": "udemy",
+      "company": "Udemy",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I have purchased a lot of courses on…",
+      "titleI18n": [
+        "I have purchased a lot of courses on…",
+        "강좌를 정말 많이 샀는데…"
+      ],
+      "summary": [
+        "Was refused a refund on a newly purchased six-week course after watching only the first five lessons, which the reviewer says were mostly promotional.",
+        "새로 산 6주짜리 강좌에서 대부분 홍보성인 첫 5개 강의만 봤는데 환불을 거부당했다고 말합니다."
+      ],
+      "text": "Was refused a refund on a newly purchased six-week course after watching only the first five lessons, which the reviewer says were mostly promotional.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b03423a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b03423a",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6af1852d",
+      "companyId": "udemy",
+      "company": "Udemy",
+      "platform": "Trustpilot",
+      "rating": 2,
+      "date": "2026-11-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great courses, but unacceptable support and missing funds",
+      "titleI18n": [
+        "Great courses, but unacceptable support and missing funds",
+        "강좌는 좋지만 지원은 최악이고 자금이 묶였다"
+      ],
+      "summary": [
+        "Praises course variety and quality but says support repeatedly failed to resolve a long-running $1 uncollected-funds notice, prompting the reviewer to remove their own courses.",
+        "강좌의 다양성과 품질은 칭찬하지만, 오래된 1달러 미수령 자금 문제를 지원팀이 해결하지 못해 결국 자신이 올린 강좌를 내렸다고 말합니다."
+      ],
+      "text": "Praises course variety and quality but says support repeatedly failed to resolve a long-running $1 uncollected-funds notice, prompting the reviewer to remove their own courses.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6af1852d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af1852d",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b09f326",
+      "companyId": "udemy",
+      "company": "Udemy",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Charged a renewal with no warning, then refused a same-day refund",
+      "titleI18n": [
+        "Charged a renewal with no warning, then refused a same-day refund",
+        "경고 없이 갱신 요금을 청구하고 당일 환불도 거부"
+      ],
+      "summary": [
+        "Says the subscription auto-renewed with no reminder and Udemy refused a refund requested the same day even though no course content had been used.",
+        "구독이 안내 없이 자동 갱신됐고 강의를 전혀 이용하지 않았는데도 당일 요청한 환불을 거부했다고 말합니다."
+      ],
+      "text": "Says the subscription auto-renewed with no reminder and Udemy refused a refund requested the same day even though no course content had been used.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b09f326",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b09f326",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae9a6f8",
+      "companyId": "udemy",
+      "company": "Udemy",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Scam DO NOT PAY",
+      "titleI18n": [
+        "Scam DO NOT PAY",
+        "사기, 돈 내지 마세요"
+      ],
+      "summary": [
+        "Says paying for a year of \"access to all courses\" still leaves the courses the reviewer wanted excluded, and the refund was refused.",
+        "1년 \"전체 강좌 이용권\"을 결제했는데도 원하는 강좌가 포함되지 않았고 환불도 거부당했다고 주장합니다."
+      ],
+      "text": "Says paying for a year of \"access to all courses\" still leaves the courses the reviewer wanted excluded, and the refund was refused.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6ae9a6f8",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae9a6f8",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6aa984bd",
+      "companyId": "udemy",
+      "company": "Udemy",
+      "platform": "Trustpilot",
+      "rating": 4,
+      "date": "2026-09-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Really good platform",
+      "titleI18n": [
+        "Really good platform",
+        "정말 좋은 플랫폼"
+      ],
+      "summary": [
+        "Calls Udemy a really good platform that the reviewer has used for several years.",
+        "몇 년째 사용해 온 정말 좋은 플랫폼이라고 평가합니다."
+      ],
+      "text": "Calls Udemy a really good platform that the reviewer has used for several years.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6aa984bd",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa984bd",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b30e08d",
+      "companyId": "coursera",
+      "company": "Coursera",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I subscribed to a Coursera's course",
+      "titleI18n": [
+        "I subscribed to a Coursera's course",
+        "Coursera 강좌를 구독했는데"
+      ],
+      "summary": [
+        "Was charged $29 a month for three months ($87) and was refused a refund even after contacting support immediately after the latest charge.",
+        "3개월 동안 매달 $29씩 총 $87이 청구됐고, 마지막 결제 직후 지원팀에 연락했는데도 환불을 거부당했다고 말합니다."
+      ],
+      "text": "Was charged $29 a month for three months ($87) and was refused a refund even after contacting support immediately after the latest charge.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b30e08d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b30e08d",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2db2c5",
+      "companyId": "coursera",
+      "company": "Coursera",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-25",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Auto-renewed for $424 with tax—no reminder, zero use, and zero flexibility",
+      "titleI18n": [
+        "Auto-renewed for $424 with tax—no reminder, zero use, and zero flexibility",
+        "세금 포함 $424 자동 갱신, 안내도 사용도 없고 융통성도 없다"
+      ],
+      "summary": [
+        "Says the annual plan silently renewed at $424 including tax after six months of no use, and refund support stonewalled the request five days past a 14-day window.",
+        "6개월 넘게 사용하지 않은 연간 요금제가 안내 없이 세금 포함 $424로 갱신됐고, 14일 환불 기간을 5일 넘겼다는 이유로 지원팀이 요청을 막았다고 말합니다."
+      ],
+      "text": "Says the annual plan silently renewed at $424 including tax after six months of no use, and refund support stonewalled the request five days past a 14-day window.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2db2c5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2db2c5",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2a18fc",
+      "companyId": "coursera",
+      "company": "Coursera",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "A valued customer when you pay. A terrorist when you ask for a refund.",
+      "titleI18n": [
+        "A valued customer when you pay. A terrorist when you ask for a refund.",
+        "돈 낼 땐 소중한 고객, 환불 요청 땐 테러리스트"
+      ],
+      "summary": [
+        "Learned of a $79 renewal from the bank with no reminder, cancelled within an hour with zero usage, and was refused a refund days later.",
+        "은행을 통해 안내 없이 갱신된 $79을 알았고 한 시간 안에 취소했지만, 며칠 뒤 환불을 거부당했다고 말합니다."
+      ],
+      "text": "Learned of a $79 renewal from the bank with no reminder, cancelled within an hour with zero usage, and was refused a refund days later.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b2a18fc",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2a18fc",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b26c9c5",
+      "companyId": "coursera",
+      "company": "Coursera",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The irony of Coursera teaching deceptive design patterns while seemingly using them itself is unbelievable.",
+      "titleI18n": [
+        "The irony of Coursera teaching deceptive design patterns while seemingly using them itself is unbelievable.",
+        "속임수 디자인을 가르치는 Coursera가 정작 그 패턴을 쓴다는 게 믿기지 않는다"
+      ],
+      "summary": [
+        "Says a free trial turned into recurring monthly charges with no trial-ending notice, billing notice or receipts, although the course itself teaches forced-continuity design patterns.",
+        "무료 체험이 종료 안내나 결제 알림, 영수증도 없이 매달 반복 청구로 이어졌는데, 정작 수강 중인 강좌가 강제 연속 결제 같은 속임수 디자인을 가르치고 있었다고 비판합니다."
+      ],
+      "text": "Says a free trial turned into recurring monthly charges with no trial-ending notice, billing notice or receipts, although the course itself teaches forced-continuity design patterns.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b26c9c5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b26c9c5",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2390ef",
+      "companyId": "coursera",
+      "company": "Coursera",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Support is pretty useless",
+      "titleI18n": [
+        "Support is pretty useless",
+        "고객 지원은 거의 쓸모없다"
+      ],
+      "summary": [
+        "Describes support as an AI exchange that repeats website text, and says there was no payments tab to accept a Black Friday offer.",
+        "지원이 웹사이트 문구를 반복하는 AI 대화에 불과하며, 블랙프라이데이 혜택을 받을 결제 수단 탭도 없었다고 말합니다."
+      ],
+      "text": "Describes support as an AI exchange that repeats website text, and says there was no payments tab to accept a Black Friday offer.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b2390ef",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2390ef",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b205551",
+      "companyId": "coursera",
+      "company": "Coursera",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Their support experience is terrible",
+      "titleI18n": [
+        "Their support experience is terrible",
+        "고객 지원 경험이 끔찍하다"
+      ],
+      "summary": [
+        "Could not redeem a bundled Google AI Pro offer through the AI chat, and says the human agent who finally answered closed the ticket without explanation.",
+        "포함된 Google AI Pro 혜택을 AI 채팅으로 사용할 수 없었고, 겨우 연결된 상담원이 설명 없이 티켓을 닫았다고 말합니다."
+      ],
+      "text": "Could not redeem a bundled Google AI Pro offer through the AI chat, and says the human agent who finally answered closed the ticket without explanation.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b205551",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b205551",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2a9b6f",
+      "companyId": "coursera",
+      "company": "Coursera",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "STAY AWAY!!!!!",
+      "titleI18n": [
+        "STAY AWAY!!!!!",
+        "절대 접근하지 마세요!!!"
+      ],
+      "summary": [
+        "Claims the course material is old YouTube-style content and that the certificate carries little real-world value.",
+        "강의 내용이 오래된 유튜브 영상 수준이고 수료증의 실제 가치도 거의 없다고 주장합니다."
+      ],
+      "text": "Claims the course material is old YouTube-style content and that the certificate carries little real-world value.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b2a9b6f",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2a9b6f",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b1069df",
+      "companyId": "coursera",
+      "company": "Coursera",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Terrible",
+      "titleI18n": [
+        "Terrible",
+        "끔찍함"
+      ],
+      "summary": [
+        "Calls the courses low-quality fluff and says a certificate is stuck pending peer reviews, with support unable to speed it up.",
+        "강좌가 저품질의 군더더기이고 수료증이 동료 평가 대기에서 멈춰 있으며 지원팀도 앞당기지 못한다고 말합니다."
+      ],
+      "text": "Calls the courses low-quality fluff and says a certificate is stuck pending peer reviews, with support unable to speed it up.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b1069df",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1069df",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b29c839",
+      "companyId": "skillshare",
+      "company": "Skillshare",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The worst customer service I've ever experienced!",
+      "titleI18n": [
+        "The worst customer service I've ever experienced!",
+        "내가 겪은 최악의 고객 서비스"
+      ],
+      "summary": [
+        "After two years as a paying customer, was charged on auto-renewal, got no reminder, was refused a same-day refund and was passed between four agents copy-pasting replies.",
+        "2년차 유료 고객으로서 자동 갱신 요금이 청구됐고 안내도 없었으며, 당일 환불 요청을 거부당한 뒤 같은 답변만 복사하는 상담원 네 명을 전전했다고 말합니다."
+      ],
+      "text": "After two years as a paying customer, was charged on auto-renewal, got no reminder, was refused a same-day refund and was passed between four agents copy-pasting replies.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6b29c839",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b29c839",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b213a09",
+      "companyId": "skillshare",
+      "company": "Skillshare",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Auto-renewal charged $24.00",
+      "titleI18n": [
+        "Auto-renewal charged $24.00",
+        "$24 자동 갱신이 청구됐다"
+      ],
+      "summary": [
+        "Was charged $24 on auto-renewal with no account activity, was offered only gift vouchers instead of a refund, had the ticket closed, and says catalog quality has dropped.",
+        "계정 활동 없이 $24가 자동 갱신으로 청구됐고 환불 대신 기프트 바우처만 제안받은 뒤 티켓이 닫혔으며, 카탈로그 품질도 떨어졌다고 말합니다."
+      ],
+      "text": "Was charged $24 on auto-renewal with no account activity, was offered only gift vouchers instead of a refund, had the ticket closed, and says catalog quality has dropped.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b213a09",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b213a09",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b17ea33",
+      "companyId": "skillshare",
+      "company": "Skillshare",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Good courses on a terrible website",
+      "titleI18n": [
+        "Good courses on a terrible website",
+        "강좌는 좋지만 웹사이트는 최악"
+      ],
+      "summary": [
+        "Praises the courses but says the cancel button is buried in code and that courses cannot be browsed without an annual subscription.",
+        "강좌는 훌륭하지만 해지 버튼이 코드 속에 숨겨져 있고 연간 구독 없이는 강좌를 둘러볼 수도 없다고 말합니다."
+      ],
+      "text": "Praises the courses but says the cancel button is buried in code and that courses cannot be browsed without an annual subscription.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6b17ea33",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b17ea33",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b0f4b1a",
+      "companyId": "skillshare",
+      "company": "Skillshare",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Scummy Renewal Process",
+      "titleI18n": [
+        "Scummy Renewal Process",
+        "치사한 갱신 절차"
+      ],
+      "summary": [
+        "Says the promised reminder cannot be found and refunds are refused even on the day of renewal when the service has not been used.",
+        "약속한 안내 메일을 찾을 수 없고, 이용하지 않았는데도 갱신 당일 환불을 거부한다고 말합니다."
+      ],
+      "text": "Says the promised reminder cannot be found and refunds are refused even on the day of renewal when the service has not been used.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b0f4b1a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b0f4b1a",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b2578aa",
+      "companyId": "skillshare",
+      "company": "Skillshare",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "A cornucopia of creative learning",
+      "titleI18n": [
+        "A cornucopia of creative learning",
+        "창작 학습의 보고"
+      ],
+      "summary": [
+        "Calls Skillshare a cornucopia of creative learning and well worth the money.",
+        "Skillshare를 창작 학습의 보고 같고 돈이 아깝지 않다고 평가합니다."
+      ],
+      "text": "Calls Skillshare a cornucopia of creative learning and well worth the money.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b2578aa",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b2578aa",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b1fd5c7",
+      "companyId": "skillshare",
+      "company": "Skillshare",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-12-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great for learning anything!",
+      "titleI18n": [
+        "Great for learning anything!",
+        "무엇이든 배우기 좋다!"
+      ],
+      "summary": [
+        "Says Skillshare is very affordable and lets you learn about any area you are curious about.",
+        "가격이 매우 합리적이고 궁금한 분야는 무엇이든 배울 수 있다고 말합니다."
+      ],
+      "text": "Says Skillshare is very affordable and lets you learn about any area you are curious about.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6b1fd5c7",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b1fd5c7",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6aee1a78",
+      "companyId": "skillshare",
+      "company": "Skillshare",
+      "platform": "Trustpilot",
+      "rating": 4,
+      "date": "2026-11-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I enjoy Skillshare",
+      "titleI18n": [
+        "I enjoy Skillshare",
+        "Skillshare는 즐겁다"
+      ],
+      "summary": [
+        "Enjoys Skillshare but felt ambushed by the renewal; the no-refund policy was softened by a transferable membership coupon.",
+        "Skillshare는 즐겁지만 갱신 과정에서 기습당한 기분이었고, 환불 불가 정책이 양도 가능한 이용권으로 다소 완화됐다고 말합니다."
+      ],
+      "text": "Enjoys Skillshare but felt ambushed by the renewal; the no-refund policy was softened by a transferable membership coupon.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6aee1a78",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aee1a78",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6aeb393b",
+      "companyId": "skillshare",
+      "company": "Skillshare",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "what more can i say",
+      "titleI18n": [
+        "what more can i say",
+        "더 무슨 말이 필요하나"
+      ],
+      "summary": [
+        "Describes Skillshare as excellent, informative and easy to use, and would recommend it.",
+        "훌륭하고 유익하며 사용하기 쉽다며 추천한다고 평가합니다."
+      ],
+      "text": "Describes Skillshare as excellent, informative and easy to use, and would recommend it.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6aeb393b",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aeb393b",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ae4d39a",
+      "companyId": "skillshare",
+      "company": "Skillshare",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "No renewal reminder and no refund, even when requested the same day",
+      "titleI18n": [
+        "No renewal reminder and no refund, even when requested the same day",
+        "갱신 안내도 없고 당일 요청한 환불도 거부"
+      ],
+      "summary": [
+        "Says the subscription renewed with no reminder and a same-day refund request was refused even though the platform had not been used for 12 months.",
+        "갱신 안내 없이 구독이 연장됐고, 12개월 동안 이용하지 않았는데도 당일 환불 요청이 거부됐다고 말합니다."
+      ],
+      "text": "Says the subscription renewed with no reminder and a same-day refund request was refused even though the platform had not been used for 12 months.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ae4d39a",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ae4d39a",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ad252d1",
+      "companyId": "skillshare",
+      "company": "Skillshare",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Make sure you do not have auto-renew on.",
+      "titleI18n": [
+        "Make sure you do not have auto-renew on.",
+        "자동 갱신은 꼭 꺼 두세요"
+      ],
+      "summary": [
+        "Warns that Skillshare sends no renewal notice, claims it did, and refuses refunds.",
+        "Skillshare가 갱신 안내를 보내지 않고 보냈다고 주장하며 환불을 거부한다고 경고합니다."
+      ],
+      "text": "Warns that Skillshare sends no renewal notice, claims it did, and refuses refunds.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6ad252d1",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad252d1",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a91021e",
+      "companyId": "talentlms",
+      "company": "TalentLMS",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-08-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Talent Development Team Lead",
+      "titleI18n": [
+        "Talent Development Team Lead",
+        "인재개발팀 리드"
+      ],
+      "summary": [
+        "A six-year customer praises the support and cost-effectiveness of TalentLMS and its new Skills product.",
+        "6년째 사용 중인 고객으로서 지원과 가성비, 새로 나온 Skills 제품을 칭찬합니다."
+      ],
+      "text": "A six-year customer praises the support and cost-effectiveness of TalentLMS and its new Skills product.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6a91021e",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a91021e",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6a5e1f32",
+      "companyId": "talentlms",
+      "company": "TalentLMS",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-07-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Excellent LMS with great value and support",
+      "titleI18n": [
+        "Excellent LMS with great value and support",
+        "가성비와 지원이 뛰어난 LMS"
+      ],
+      "summary": [
+        "A customer since 2018 calls TalentLMS easy to use, competitively priced and well supported, with webinars and an active community.",
+        "2018년부터 사용한 고객으로서 사용하기 쉽고 가격 경쟁력과 지원이 좋으며 웨비나와 커뮤니티도 활발하다고 평가합니다."
+      ],
+      "text": "A customer since 2018 calls TalentLMS easy to use, competitively priced and well supported, with webinars and an active community.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6a5e1f32",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a5e1f32",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6aa7f726",
+      "companyId": "skillsoft",
+      "company": "Skillsoft",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Worse than nothing courses",
+      "titleI18n": [
+        "Worse than nothing courses",
+        "강좌가 없는 것보다 못하다"
+      ],
+      "summary": [
+        "A brief one-line review saying the courses are worse than nothing.",
+        "강좌가 차라리 없는 것만 못하다는 한 줄 리뷰입니다."
+      ],
+      "text": "A brief one-line review saying the courses are worse than nothing.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6aa7f726",
+      "listingUrl": "https://www.trustpilot.com/reviews/6aa7f726",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6b11ab26",
+      "companyId": "articulate-360",
+      "company": "Articulate 360",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-12-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Refused to refund a subscription-level…",
+      "titleI18n": [
+        "Refused to refund a subscription-level…",
+        "구독 등급 문제 환불을 거부했다…"
+      ],
+      "summary": [
+        "Says Articulate refused a refund for a subscription downgrade requested more than a month before renewal, even after escalating to a supervisor.",
+        "갱신 한 달 전에 요청한 구독 등급 하향에 대한 환불을 관리자에게 에스컬레이션한 뒤에도 거부했다고 말합니다."
+      ],
+      "text": "Says Articulate refused a refund for a subscription downgrade requested more than a month before renewal, even after escalating to a supervisor.",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/6b11ab26",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b11ab26",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-6ab51a13",
+      "companyId": "learnupon",
+      "company": "LearnUpon",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Very spammy…",
+      "titleI18n": [
+        "Very spammy…",
+        "너무 스팸 같다…"
+      ],
+      "summary": [
+        "Says LearnUpon kept sending unsolicited LinkedIn messages after being told the reviewer was not interested, so they would not trust the company.",
+        "관심 없다고 밝힌 뒤에도 LearnUpon이 링크드인으로 원치 않는 메시지를 계속 보내 신뢰할 수 없다고 말합니다."
+      ],
+      "text": "Says LearnUpon kept sending unsolicited LinkedIn messages after being told the reviewer was not interested, so they would not trust the company.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6ab51a13",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ab51a13",
+      "collectedAt": "2026-12-28"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "pluralsight",
+      "company": "Pluralsight",
+      "platform": "Trustpilot",
+      "rating": 2.1,
+      "reviewCount": 1009,
+      "url": "https://www.trustpilot.com/review/pluralsight.com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "udemy",
+      "company": "Udemy",
+      "platform": "Trustpilot",
+      "rating": 1.5,
+      "reviewCount": 2004,
+      "url": "https://www.trustpilot.com/review/udemy.com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "coursera",
+      "company": "Coursera",
+      "platform": "Trustpilot",
+      "rating": 1.2,
+      "reviewCount": 1513,
+      "url": "https://www.trustpilot.com/review/coursera.org",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "skillshare",
+      "company": "Skillshare",
+      "platform": "Trustpilot",
+      "rating": 4,
+      "reviewCount": 4263,
+      "url": "https://www.trustpilot.com/review/skillshare.com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "linkedin-learning",
+      "company": "LinkedIn (LinkedIn Learning)",
+      "platform": "Trustpilot",
+      "rating": 1.1,
+      "reviewCount": 4150,
+      "url": "https://www.trustpilot.com/review/linkedin.com",
+      "collectedAt": "2026-12-28",
+      "notes": "Trustpilot listing for linkedin.com overall (covers Premium subscriptions and account issues, not only LinkedIn Learning); used as context only, so no reviews from this listing were copied into competitorReviews."
+    },
+    {
+      "companyId": "talentlms",
+      "company": "TalentLMS",
+      "platform": "Trustpilot",
+      "rating": 2.7,
+      "reviewCount": 169,
+      "url": "https://www.trustpilot.com/review/talentlms.com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "skillsoft",
+      "company": "Skillsoft",
+      "platform": "Trustpilot",
+      "rating": 1.7,
+      "reviewCount": 21,
+      "url": "https://www.trustpilot.com/review/skillsoft.com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "articulate-360",
+      "company": "Articulate 360",
+      "platform": "Trustpilot",
+      "rating": 1.3,
+      "reviewCount": 134,
+      "url": "https://www.trustpilot.com/review/articulate.com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "companyId": "learnupon",
+      "company": "LearnUpon",
+      "platform": "Trustpilot",
+      "rating": 3.2,
+      "reviewCount": 1,
+      "url": "https://www.trustpilot.com/review/learnupon.com",
+      "collectedAt": "2026-12-28"
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-28",
+    "pages": [],
+    "counts": {
+      "pluralsight": 9,
+      "udemy": 8,
+      "coursera": 8,
+      "skillshare": 10,
+      "talentlms": 2,
+      "skillsoft": 1,
+      "articulate-360": 1,
+      "learnupon": 1
+    }
+  },
+  "brandLogos": {
+    "mindtools-kineo": "/brand/agent-mochi.webp",
+    "pluralsight": "",
+    "udemy": "",
+    "coursera": "",
+    "skillshare": "",
+    "linkedin-learning": "",
+    "talentlms": "",
+    "skillsoft": "",
+    "articulate-360": "",
+    "learnupon": ""
+  },
+  "names": {
+    "mindtools-kineo": "Mindtools Kineo",
+    "pluralsight": "Pluralsight",
+    "udemy": "Udemy",
+    "coursera": "Coursera",
+    "skillshare": "Skillshare",
+    "linkedin-learning": "LinkedIn (LinkedIn Learning)",
+    "talentlms": "TalentLMS",
+    "skillsoft": "Skillsoft",
+    "articulate-360": "Articulate 360",
+    "learnupon": "LearnUpon"
+  },
+  "profiles": {
+    "mindtools-kineo": {
+      "model": [
+        "Workplace learning, LMS and corporate training content",
+        "직무 학습·기업 교육(LMS·콘텐츠·컨설팅)"
+      ],
+      "price": [
+        "From £4.92/user/month",
+        "시작가 £4.92/user/month"
+      ],
+      "priceUrl": "https://mindtools-kineo.com/products-services/performance-enablement/m-suite/",
+      "difference": [
+        "Mindtools Kineo is a workplace learning provider that combines management and leadership development (M: Suite), a ready-made course library (Kineo Courses), learning platforms (Totara, Learnforce) and custom learning design and consultancy for corporate L&D teams.",
+        "Mindtools Kineo는 관리자·리더십 개발(M: Suite), 즉시 사용 가능한 과정 라이브러리(Kineo Courses), 학습 플랫폼(Totara, Learnforce), 맞춤형 학습 설계·컨설팅을 하나로 묶어 기업 L&D 팀에 제공하는 직무 학습(워크플레이스 러닝) 기업입니다."
+      ]
+    }
+  },
+  "ownId": "mindtools-kineo"
+}

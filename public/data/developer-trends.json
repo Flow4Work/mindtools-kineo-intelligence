@@ -1,0 +1,86 @@
+{
+  "collectedAt": "2026-12-28",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "Worldwide",
+  "window": {
+    "last": [
+      "2026-11-28",
+      "2026-12-27"
+    ],
+    "prev": [
+      "2026-10-29",
+      "2026-11-27"
+    ]
+  },
+  "metric": "Google Trends search interest index (five queries compared, 60-day peak = 100), 30-day average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(5개 키워드 비교, 최근 60일 최고치=100), 30일 평균",
+  "tested": 338,
+  "note": "Google Trends search interest, five queries compared on one scale, average of the last 30 days (Nov 28 - Dec 27, 2026) vs the previous 30 days (Oct 29 - Nov 27, 2026). Mindtools Kineo sells workplace learning to L&D teams (M: Suite management development, Kineo Courses library, Totara and Learnforce LMS), so the five picks track the skills-gap, AI-at-work and 2027-planning demand its buyers search for. 338 queries were tested (leadership, compliance, L&D and AI-skills terms); the five shown all rose at least 50% month over month with no zero-sampled low-volume artifact: skills gap +246.4% (0.9 -> 3.2), ai fluency +83.9% (1.0 -> 1.9), ai tools for work +63.5% (3.8 -> 6.3), 2027 trends +62.0% (4.6 -> 7.4), 2027 predictions +216.9% (6.5 -> 20.6). Head terms such as learning and development, leadership training and compliance training were flat or down over the same window.",
+  "fields": [
+    {
+      "id": "field-1",
+      "query": "skills gap",
+      "en": "Skills gap",
+      "ko": "스킬 갭",
+      "shortEn": "Skills gap",
+      "shortKo": "스킬 갭",
+      "prev": 0.9,
+      "last": 3.2,
+      "growth": 246.4,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "query": "ai fluency",
+      "en": "AI fluency",
+      "ko": "AI 활용 역량",
+      "shortEn": "AI fluency",
+      "shortKo": "AI 활용 역량",
+      "prev": 1,
+      "last": 1.9,
+      "growth": 83.9,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "query": "ai tools for work",
+      "en": "AI tools for work",
+      "ko": "업무용 AI 도구",
+      "shortEn": "AI tools for work",
+      "shortKo": "업무용 AI 도구",
+      "prev": 3.8,
+      "last": 6.3,
+      "growth": 63.5,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "query": "2027 trends",
+      "en": "2027 trends",
+      "ko": "2027 트렌드",
+      "shortEn": "2027 trends",
+      "shortKo": "2027 트렌드",
+      "prev": 4.6,
+      "last": 7.4,
+      "growth": 62,
+      "breakout": false
+    },
+    {
+      "id": "field-5",
+      "query": "2027 predictions",
+      "en": "2027 predictions",
+      "ko": "2027 전망",
+      "shortEn": "2027 predictions",
+      "shortKo": "2027 전망",
+      "prev": 6.5,
+      "last": 20.6,
+      "growth": 216.9,
+      "breakout": false
+    }
+  ],
+  "title": {
+    "en": "Emerging Workplace Learning Demand",
+    "ko": "떠오르는 직무 학습 수요"
+  }
+}

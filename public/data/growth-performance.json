@@ -1,0 +1,111 @@
+{
+  "collectedAt": "2026-12-28",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/mindtools-kineo-com",
+  "crosscheck": "https://www.similarweb.com/website/mindtools-kineo.com/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 8160,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 8240,
+      "mom": 0.94
+    }
+  ],
+  "channels": [
+    [
+      "Search",
+      "검색",
+      37.9
+    ],
+    [
+      "Direct",
+      "직접 방문",
+      33.7
+    ],
+    [
+      "Referrals",
+      "추천(외부 링크)",
+      10.2
+    ],
+    [
+      "Social",
+      "소셜",
+      5.5
+    ],
+    [
+      "Email",
+      "이메일",
+      4.1
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      3.4
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      2
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      1.9
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      1.4
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      45.8
+    ],
+    [
+      "United Kingdom",
+      "영국",
+      24.6
+    ],
+    [
+      "India",
+      "인도",
+      12.2
+    ],
+    [
+      "Canada",
+      "캐나다",
+      11.7
+    ],
+    [
+      "Australia",
+      "호주",
+      5.8
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 11,
+    "pagesPerVisit": 1.42,
+    "bounceRate": 42.18
+  },
+  "funnelSource": "https://mindtoolskineo.bamboohr.com/careers/46",
+  "terms": "https://mindtools-kineo.com/products-services/performance-enablement/m-suite/",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/mindtools-kineo.com/overview/"
+  },
+  "targets": {
+    "visits": 50000,
+    "bounceRate": 40,
+    "referralAI": 8
+  },
+  "baselineVisits": 8240
+}
